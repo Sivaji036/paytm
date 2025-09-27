@@ -1,0 +1,38 @@
+.power {
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  animation-timing-function: ease;
+  animation-direction: alternate;
+}
+
+.power span {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(231, 8, 8);
+  display: inline-block;
+  border-radius: 100%;
+  animation: og 1s linear infinite;
+}
+
+@keyframes og {
+  0%{
+    transform: translate(0px,0px);
+  }
+  25%{
+    transform:translate(200px,0px);
+  }
+  50%{
+    transform:translate(200px,200px);
+  }
+  75%{
+    transform:translate(0px,200px);
+  }
+  100%{
+    transform:translate(0px,0px)
+  }
+}
